@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercice 6 — Gestion de Tâches</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <span>📋</span>
+  <h1>TaskManager</h1>
+  <div class="nav-tabs">
+    <button class="active" onclick="switchView('taches')">Tâches</button>
+    <button onclick="switchView('utilisateurs')">Utilisateurs</button>
+  </div>
+</header>
+
+<div class="layout">
+
+  <!-- SIDEBAR -->
+  <div class="sidebar">
+
+    <!-- Ajouter utilisateur -->
+    <div class="section">
+      <div class="section-header">👤 Nouvel utilisateur</div>
+      <div class="section-body">
+        <input type="text" id="u-nom" placeholder="Nom complet">
+        <input type="text" id="u-role" placeholder="Rôle">
+        <button class="btn btn-primary" onclick="ajouterUser()">
+          + Ajouter
+        </button>
+      </div>
+    </div>
+
+    <!-- Ajouter tâche -->
+    <div class="section">

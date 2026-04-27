@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercice 4 — Liste Dynamique</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="carte">
+    <h1>📋 Liste dynamique</h1>
+
+    <div class="input-row">
+      <input type="text" id="saisie"
+             placeholder="Ajouter un élément..."
+             onkeydown="if(event.key==='Enter') ajouter()">
+      <button onclick="ajouter()">Ajouter</button>
+    </div>
+
+    <div class="compteur" id="compteur">0 élément(s)</div>
+
+    <ul id="liste"></ul>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

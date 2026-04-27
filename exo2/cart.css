@@ -1,0 +1,12 @@
+.carte {
+    border: 2px solid #ccc;
+    padding: 20px;
+    width: 50%;
+    transition: background-color 0.3s; /* Pour un changement fluide */
+}
+
+/* Le survol (hover) */
+.carte:hover {
+    background-color: #1d2a7c; /* Change la couleur au survol */
+    cursor: pointer;
+}

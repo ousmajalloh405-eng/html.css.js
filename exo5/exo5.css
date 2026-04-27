@@ -1,0 +1,89 @@
+/* ===== VARIABLES THEME CLAIR ===== */
+:root[data-theme="clair"] {
+  --bg:         #f8fafc;
+  --surface:    #ffffff;
+  --texte:      #0f172a;
+  --texte-sec:  #64748b;
+  --border:     #e2e8f0;
+  --btn-bg:     #0f172a;
+  --btn-texte:  #ffffff;
+}
+
+/* ===== VARIABLES THEME SOMBRE ===== */
+:root[data-theme="sombre"] {
+  --bg:         #0f172a;
+  --surface:    #1e293b;
+  --texte:      #f1f5f9;
+  --texte-sec:  #94a3b8;
+  --border:     #334155;
+  --btn-bg:     #f1f5f9;
+  --btn-texte:  #0f172a;
+}
+
+/* ===== GENERAL ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  transition: background 0.3s, color 0.3s, border-color 0.3s;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: var(--bg);
+  color: var(--texte);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+/* ===== CARTE ===== */
+.carte {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 3rem 2.5rem;
+  text-align: center;
+  max-width: 400px;
+  width: 100%;
+}
+
+/* ===== ICONE ===== */
+.icone {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  display: block;
+}
+
+/* ===== TITRE ===== */
+h1 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: var(--texte);
+}
+
+/* ===== PARAGRAPHE ===== */
+p {
+  color: var(--texte-sec);
+  margin-bottom: 2rem;
+  line-height: 1.6;
+}
+
+/* ===== BOUTON ===== */
+button {
+  background: var(--btn-bg);
+  color: var(--btn-texte);
+  border: none;
+  padding: 0.8rem 2rem;
+  border-radius: 10px;
+  font-size: 1rem;
+  cursor: pointer;
+  width: 100%;
+  transition: opacity 0.2s;
+}
+
+button:hover {
+  opacity: 0.85;
+}

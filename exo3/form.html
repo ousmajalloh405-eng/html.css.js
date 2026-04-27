@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    
+    <title>formulaire</title>
+     <script src="form.js" defer></script>
+</head>
+<body>
+    <form id="monFormulaire">
+  <label>Nom : <input type="text" id="nom" required></label><br>
+  <label>Âge : <input type="number" id="age" required></label><br>
+
+  <p>Sexe :
+    <input type="radio" name="sexe" value="Homme"> Homme
+    <input type="radio" name="sexe" value="Femme"> Femme
+  </p>
+
+  <p>Loisirs :
+    <input type="checkbox" name="loisir" value="Sport"> Sport
+    <input type="checkbox" name="loisir" value="Lecture"> Lecture
+    <input type="checkbox" name="loisir" value="Musique"> Musique
+  </p>
+
+  <label>Pays :
+    <select id="pays">
+      <option value="">-- Choisir --</option>
+      <option value="Senegal">Sénégal</option>
+      <option value="Mali">Mali</option>
+      <option value="France">France</option>
+    </select>
+  </label><br>
+
+  <label>Commentaire : <textarea id="comment"></textarea></label><br>
+  <button type="button" onclick="validerFormulaire()">Envoyer</button>
+</form>
+
+<div id="resultat"></div>
+    
+</body>
+</html>
