@@ -4,26 +4,104 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Exercice 4 — Liste Dynamique</title>
-  <link rel="stylesheet" href="style.css">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #f8fafc;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem 1rem;
+    }
+    .carte {
+      background: #fff;
+      border: 1px solid #e2e8f0;
+      border-radius: 16px;
+      padding: 2rem;
+      width: 100%;
+      max-width: 450px;
+    }
+    h1 { font-size: 1.4rem; color: #0f172a; margin-bottom: 1.5rem; }
+    .input-row {
+      display: flex;
+      gap: 0.5rem;
+      margin-bottom: 1.5rem;
+    }
+    input[type="text"] {
+      flex: 1;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      padding: 0.6rem 0.8rem;
+      font-size: 0.95rem;
+      outline: none;
+    }
+    button {
+      background: #0f172a;
+      color: #fff;
+      border: none;
+      padding: 0.6rem 1.2rem;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.9rem;
+    }
+    ul { list-style: none; display: flex; flex-direction: column; gap: 0.5rem; }
+    li {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      padding: 0.6rem 0.8rem;
+      font-size: 0.95rem;
+    }
+    .suppr {
+      background: none;
+      color: #94a3b8;
+      border: none;
+      font-size: 1rem;
+      cursor: pointer;
+      padding: 0 0.3rem;
+    }
+    .suppr:hover { color: #ef4444; }
+  </style>
 </head>
 <body>
-
   <div class="carte">
     <h1>📋 Liste dynamique</h1>
-
     <div class="input-row">
-      <input type="text" id="saisie"
-             placeholder="Ajouter un élément..."
+      <input type="text" id="saisie" placeholder="Ajouter un élément..."
              onkeydown="if(event.key==='Enter') ajouter()">
       <button onclick="ajouter()">Ajouter</button>
     </div>
-
-    <div class="compteur" id="compteur">0 élément(s)</div>
-
     <ul id="liste"></ul>
   </div>
 
-  <script src="script.js"></script>
+  <script>
+    function ajouter() {
+      const input = document.getElementById("saisie");
+      const texte = input.value.trim();
+      if (!texte) return;
 
+      const li = document.createElement("li");
+
+      const span = document.createElement("span");
+      span.textContent = texte;
+
+      const btn = document.createElement("button");
+      btn.textContent = "✕";
+      btn.className = "suppr";
+      btn.onclick = function() { li.remove(); };
+
+      li.appendChild(span);
+      li.appendChild(btn);
+      document.getElementById("liste").appendChild(li);
+
+      input.value = "";
+      input.focus();
+    }
+  </script>
 </body>
 </html>
